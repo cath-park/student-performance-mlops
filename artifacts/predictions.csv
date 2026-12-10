@@ -1,0 +1,6 @@
+Student_ID,predicted_performance,probability_poor
+NEW001,Poor,0.283
+NEW002,Poor,0.311
+NEW003,Excellent,0.238
+NEW004,Good,0.162
+NEW005,Good,0.249
