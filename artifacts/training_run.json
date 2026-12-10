@@ -1,0 +1,26 @@
+{
+  "trained_at": "2026-12-10T12:02:53.881188+00:00",
+  "data_path": "data/student_performance.csv",
+  "rows_train": 800,
+  "rows_test": 200,
+  "test_size": 0.2,
+  "random_state": 42,
+  "sklearn_version": "1.6.1",
+  "candidate_params": {
+    "C": 1.0,
+    "class_weight": "balanced",
+    "dual": false,
+    "fit_intercept": true,
+    "intercept_scaling": 1,
+    "l1_ratio": null,
+    "max_iter": 1000,
+    "multi_class": "deprecated",
+    "n_jobs": null,
+    "penalty": "l2",
+    "random_state": null,
+    "solver": "lbfgs",
+    "tol": 0.0001,
+    "verbose": 0,
+    "warm_start": false
+  }
+}
