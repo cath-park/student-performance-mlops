@@ -1,5 +1,5 @@
 {
-  "trained_at": "2026-12-11T00:28:58.308177+00:00",
+  "trained_at": "2026-12-11T02:09:39.251262+00:00",
   "data_path": "data/student_performance.csv",
   "rows_train": 800,
   "rows_test": 200,
